@@ -1,5 +1,7 @@
 # Ignore node modules
 node_modules/
+.env
 
 # Ignore doc.js file
-doc.js
+doc.txt
+
